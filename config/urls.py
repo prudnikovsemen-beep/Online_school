@@ -6,6 +6,7 @@ from django.urls import path
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', include('materials.urls', namespace='materials')),
 ]
 
 if settings.DEBUG:
