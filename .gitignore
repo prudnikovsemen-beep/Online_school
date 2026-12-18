@@ -60,3 +60,6 @@ show_structure.py
 img_*.png
 .txt
 flake8.txt
+
+# игнорируем папку
+TZ/
