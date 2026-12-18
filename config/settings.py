@@ -1,4 +1,3 @@
-# config/settings.py
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -24,6 +23,9 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     'rest_framework',
+
+    'users',
+    'materials',
 ]
 
 MIDDLEWARE = [
@@ -106,6 +108,13 @@ STATIC_URL = 'static/'
 STATICFILES_DIRS = [
     BASE_DIR / 'static',
 ]
+
+# Media files (User uploaded images: avatars, course & lesson previews)
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
+
+# Custom User model
+AUTH_USER_MODEL = 'users.User'
 
 # Default primary key field type
 # https://djangoproject.com
