@@ -1,0 +1,9 @@
+$kind: http-request
+name: http://127.0.0.1:8000/courses
+description: ""
+url: http://127.0.0.1:8000/courses
+method: POST
+body:
+  type: formdata
+  content: []
+order: 1000
