@@ -6,3 +6,4 @@ exclude = .git,
     env,
     venv,
     */migrations/*
+    show_structure.py
