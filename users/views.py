@@ -7,6 +7,11 @@ from users.models import Payment, User
 from users.serializers import PaymentSerializer, UserSerializer
 
 
+class UserRetrieveAPIView(generics.RetrieveAPIView):
+    queryset = User.objects.all()
+    serializer_class = UserSerializer
+
+
 class UserUpdateAPIView(generics.UpdateAPIView):
     queryset = User.objects.all()
     serializer_class = UserSerializer
