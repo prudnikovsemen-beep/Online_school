@@ -59,7 +59,7 @@ db.sqlite3
 show_structure.py
 img_*.png
 .txt
-flake8.txt
+.flake8
 
 # игнорируем папку
 TZ/
